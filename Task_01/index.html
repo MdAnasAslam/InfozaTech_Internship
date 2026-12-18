@@ -17,6 +17,7 @@
 
 <body>
     <div class="main">
+        <!-- Nav Bar Section -->
         <nav class="navContainer">
             <div class="logoSection">
                 <i class="ri-shopping-bag-4-fill"></i>
@@ -31,6 +32,29 @@
                 <i class="ri-menu-3-line"></i>
             </div>
         </nav>
+
+        <!-- Search Section -->
+        <div class="searchSection">
+            <div class="searchBox">
+                <i class="ri-search-line"></i>
+                <input type="text" id="searchInput" placeholder="Search products by name or category...">
+            </div>
+            <div class="filterGroup">
+                <select id="categoryFilter">
+                    <option value="all">All Categories</option>
+                    <option value="Electronics">Electronics</option>
+                    <option value="Clothing">Clothing</option>
+                    <option value="Home">Home</option>
+                    <option value="Accessories">Accessories</option>
+                </select>
+                <select id="sortSelect">
+                    <option value="default">Sort by</option>
+                    <option value="priceAsc">Price: Low to High</option>
+                    <option value="priceDesc">Price: High to Low</option>
+                    <option value="nameAsc">Name: A to Z</option>
+                </select>
+            </div>
+        </div>
     </div>
     <script src="script.js"></script>
 </body>

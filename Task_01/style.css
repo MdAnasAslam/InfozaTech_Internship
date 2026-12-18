@@ -17,23 +17,28 @@ body {
     background: -webkit-linear-gradient(to right, #536976, #BBD2C5);
     background: linear-gradient(to right, #536976, #BBD2C5);
     font-family: 'Google Sans';
-    padding-top: 10px;
+    padding-top: 5px;
+    padding-left: 10px;
+    padding-right: 10px;
 }
 
 .navContainer{
     height: 10%;
-    width: 70%;
+    width: 100%;
     border-radius: 15px;
-    box-shadow: 0 1px 8px 0 rgba(0, 0, 0, 0.5);
     display: flex;
-    justify-content: space-evenly;
+    justify-content: center;
     align-items: center;
-    gap: 10px;
-    margin-left: 15%;
-    margin-right: 15%;
+    gap: 30px;
 }
 
 .logoSection{
+    box-shadow: 0 1px 8px 0 rgba(0, 0, 0, 0.5);
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border-radius: 10px;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -51,6 +56,12 @@ body {
 }
 
 .menuSection{
+    box-shadow: 0 1px 8px 0 rgba(0, 0, 0, 0.5);
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border-radius: 10px;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -78,3 +89,48 @@ body {
     font-size: large;
     font-weight: bold;
 }
+
+.searchSection{
+    height: 10%;
+    width: 100%;
+    background: linear-gradient(to right, #536976, #BBD2C5);
+    box-shadow: #111 1px 1px 5px;
+    border-radius: 10px;
+    padding-top: 5px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 10px;
+}
+
+.searchBox{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.searchBox i{
+    font-size: large;
+    font-weight: bold;
+}
+
+.searchBox input{
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    border: none;
+    border-radius: 10px;
+    font-family: 'Google Sans';
+    color: #BBD2C5;
+    background: #0000001e;
+}
+
+input::placeholder{
+    color: #BBD2C5;
+}
+
+/* .filterGroup{
+
+} */
